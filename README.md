@@ -7,10 +7,11 @@ Each directory covers one vulnerability, or a pair disclosed together: a local l
 ## Latest critical research
 
 <!-- research-table:start -->
-The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. All 21 entries, every severity: [INDEX.md](INDEX.md).
+The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. All 22 entries, every severity: [INDEX.md](INDEX.md).
 
 | ID | Vulnerability | CVSS | Included |
 |---|---|---|---|
+| [CVE-2026-61500](CVE-2026-61500/) | Rejetto HFS session forgery via predictable cookie signing key | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
 | [CVE-2026-134401](CVE-2026-134401/) | Chrome Variations HTTP seed fallback: signed-seed replay and start-up denial of service | 9.6 | PoC · pcap · Suricata · raw evidence |
 | [CVE-2026-116779](CVE-2026-116779/) | FreeSWITCH SIP MESSAGE command execution | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
 | [CVE-2026-110186](CVE-2026-110186/) | Langflow code injection via pydoc scanner bypass | 9.8 | PoC · pcap · Suricata · Sigma |
@@ -20,17 +21,17 @@ The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. 
 | [CVE-2026-102785](CVE-2026-102785/) | YOOtheme Pro image handler RCE | 10.0 | PoC · pcap · Suricata · Sigma |
 | [CVE-2026-115560](CVE-2026-115560/) | PHP session upload-progress serialize handler mismatch | 9.8 | PoC · Suricata · Sigma |
 | [ZDI-CAN-33549](ZDI-CAN-33549/) | Linux kernel ksmbd SMB Direct integer underflow | 9.0 | PoC · Suricata · Sigma |
-| [ZDI-CAN-33774](ZDI-CAN-33774/) | Linux kernel ksmbd protocol dispatch race condition | 9.0 | PoC · Suricata · Sigma |
 
 CVSS is the score stated in each directory's README.
 
 <details>
-<summary>Browse all 19 CVE IDs</summary>
+<summary>Browse all 20 CVE IDs</summary>
 
 **2026**
 
 [CVE-2026-25253](CVE-2026-25253/) ·
 [CVE-2026-58115](CVE-2026-58115/) ·
+[CVE-2026-61500](CVE-2026-61500/) ·
 [CVE-2026-98432](CVE-2026-98432/) ·
 [CVE-2026-102785](CVE-2026-102785/) ·
 [CVE-2026-104007](CVE-2026-104007/) ·
