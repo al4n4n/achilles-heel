@@ -10,8 +10,6 @@ import pathlib
 import sys
 from urllib.parse import quote
 
-from jsonschema import Draft202012Validator, FormatChecker
-
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LATEST_CRITICAL = 10
 START, END = "<!-- research-table:start -->", "<!-- research-table:end -->"
@@ -69,6 +67,8 @@ def check_heading(readme, ids):
 
 
 def load():
+    # Imported here so that sync_github.py can use this module with the standard library alone.
+    from jsonschema import Draft202012Validator, FormatChecker
     schema = json.loads((ROOT / "schemas/research-entry.schema.json").read_text())
     validator = Draft202012Validator(schema, format_checker=FormatChecker())
     entries = []
