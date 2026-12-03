@@ -16,7 +16,7 @@
       "affected_product": "Movable Type",
       "rce_achieved": true,
       "dir": "CVE-2026-125615",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-125615"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-125615/README.md"
     },
     {
       "ids": [
@@ -33,7 +33,7 @@
       "affected_product": "Rejetto HFS",
       "rce_achieved": true,
       "dir": "CVE-2026-61500",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-61500"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-61500/README.md"
     },
     {
       "ids": [
@@ -50,7 +50,7 @@
       "affected_product": "Google Chrome",
       "rce_achieved": null,
       "dir": "CVE-2026-134401",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-134401"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-134401/README.md"
     },
     {
       "ids": [
@@ -67,7 +67,7 @@
       "affected_product": "Ruby",
       "rce_achieved": null,
       "dir": "CVE-2026-132825",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-132825"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-132825/README.md"
     },
     {
       "ids": [
@@ -84,7 +84,7 @@
       "affected_product": "OpenJDK",
       "rce_achieved": null,
       "dir": "CVE-2026-114938",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-114938"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-114938/README.md"
     },
     {
       "ids": [
@@ -101,7 +101,7 @@
       "affected_product": "LibreOffice",
       "rce_achieved": null,
       "dir": "CVE-2026-104007",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-104007"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-104007/README.md"
     },
     {
       "ids": [
@@ -118,7 +118,7 @@
       "affected_product": "Node.js",
       "rce_achieved": null,
       "dir": "CVE-2026-123874",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-123874"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-123874/README.md"
     },
     {
       "ids": [
@@ -134,7 +134,7 @@
       "affected_product": "Pillow",
       "rce_achieved": null,
       "dir": "CVE-2026-128067",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-128067"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-128067/README.md"
     },
     {
       "ids": [
@@ -150,7 +150,7 @@
       "affected_product": "FreeSWITCH",
       "rce_achieved": null,
       "dir": "CVE-2026-116779",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-116779"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-116779/README.md"
     },
     {
       "ids": [
@@ -166,7 +166,7 @@
       "affected_product": "Google Chrome",
       "rce_achieved": null,
       "dir": "CVE-2026-125350",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-125350"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-125350/README.md"
     },
     {
       "ids": [
@@ -182,7 +182,7 @@
       "affected_product": "Langflow",
       "rce_achieved": null,
       "dir": "CVE-2026-110186",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-110186"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-110186/README.md"
     },
     {
       "ids": [
@@ -198,7 +198,7 @@
       "affected_product": "Chromium",
       "rce_achieved": null,
       "dir": "CVE-2026-118306",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-118306"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-118306/README.md"
     },
     {
       "ids": [
@@ -214,7 +214,7 @@
       "affected_product": "Siemens SIMATIC IoT2050",
       "rce_achieved": null,
       "dir": "CVE-2026-58115",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-58115"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-58115/README.md"
     },
     {
       "ids": [
@@ -230,7 +230,7 @@
       "affected_product": "BTCPay Server",
       "rce_achieved": null,
       "dir": "btcpay-greenfield-2fa-bypass",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/btcpay-greenfield-2fa-bypass"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/btcpay-greenfield-2fa-bypass/README.md"
     },
     {
       "ids": [
@@ -246,7 +246,7 @@
       "affected_product": "Linux kernel",
       "rce_achieved": null,
       "dir": "CVE-2026-98432",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-98432"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-98432/README.md"
     },
     {
       "ids": [
@@ -262,7 +262,7 @@
       "affected_product": "YOOtheme Pro",
       "rce_achieved": null,
       "dir": "CVE-2026-102785",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-102785"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-102785/README.md"
     },
     {
       "ids": [
@@ -278,7 +278,7 @@
       "affected_product": "PHP",
       "rce_achieved": null,
       "dir": "CVE-2026-115560",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-115560"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-115560/README.md"
     },
     {
       "ids": [
@@ -294,7 +294,7 @@
       "affected_product": "Linux kernel ksmbd",
       "rce_achieved": null,
       "dir": "ZDI-CAN-33549",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/ZDI-CAN-33549"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/ZDI-CAN-33549/README.md"
     },
     {
       "ids": [
@@ -310,7 +310,7 @@
       "affected_product": "Linux kernel ksmbd",
       "rce_achieved": null,
       "dir": "ZDI-CAN-33774",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/ZDI-CAN-33774"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/ZDI-CAN-33774/README.md"
     },
     {
       "ids": [
@@ -326,7 +326,7 @@
       "affected_product": "Pillow",
       "rce_achieved": null,
       "dir": "CVE-2026-112403",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-112403"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-112403/README.md"
     },
     {
       "ids": [
@@ -342,7 +342,7 @@
       "affected_product": "GitLab",
       "rce_achieved": null,
       "dir": "CVE-2026-110264",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-110264"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-110264/README.md"
     },
     {
       "ids": [
@@ -359,7 +359,7 @@
       "affected_product": "PHP",
       "rce_achieved": null,
       "dir": "CVE-2026-109618-and-CVE-2026-109619",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-109618-and-CVE-2026-109619"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-109618-and-CVE-2026-109619/README.md"
     },
     {
       "ids": [
@@ -375,7 +375,7 @@
       "affected_product": "OpenClaw",
       "rce_achieved": null,
       "dir": "CVE-2026-25253",
-      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-25253"
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-25253/README.md"
     }
   ]
 }

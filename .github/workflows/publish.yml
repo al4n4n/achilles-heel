@@ -1,0 +1,59 @@
+name: publish
+
+# After every push to main: one GitHub release per entry, and the newest CVE IDs in the
+# repository topics and description. Both steps only change what is out of date.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: true
+
+jobs:
+  releases:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install metadata validator
+        run: |
+          python3 -m venv "$RUNNER_TEMP/catalog-env"
+          "$RUNNER_TEMP/catalog-env/bin/pip" install -r scripts/requirements.txt
+          echo "$RUNNER_TEMP/catalog-env/bin" >> "$GITHUB_PATH"
+      - name: Catalogs are current
+        run: python3 scripts/build_index.py --check
+      - name: One release per entry
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/sync_github.py releases
+
+  about:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install metadata validator
+        run: |
+          python3 -m venv "$RUNNER_TEMP/catalog-env"
+          "$RUNNER_TEMP/catalog-env/bin/pip" install -r scripts/requirements.txt
+          echo "$RUNNER_TEMP/catalog-env/bin" >> "$GITHUB_PATH"
+      - name: Catalogs are current
+        run: python3 scripts/build_index.py --check
+      - name: Newest CVE IDs in topics and description
+        env:
+          # Topics and the description are repository settings, which the workflow's own token
+          # cannot change. This needs a fine-grained token for this repository alone with
+          # Administration write access, stored as the REPO_ADMIN_TOKEN secret.
+          GH_TOKEN: ${{ secrets.REPO_ADMIN_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::notice::REPO_ADMIN_TOKEN is not set, so topics and description were left as they are"
+            exit 0
+          fi
+          python3 scripts/sync_github.py about

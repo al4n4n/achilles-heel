@@ -17,6 +17,8 @@ LATEST_CRITICAL = 10
 START, END = "<!-- research-table:start -->", "<!-- research-table:end -->"
 CITE_START, CITE_END = "<!-- citation:start -->", "<!-- citation:end -->"
 REPO_URL = "https://github.com/al4n4n/achilles-heel"
+# GitHub code search skips files over 350 KiB, so generated Markdown stays well under that.
+MAX_MARKDOWN_BYTES = 300_000
 
 
 def severity(cvss):
@@ -47,6 +49,25 @@ def included(d):
     return " · ".join(parts)
 
 
+def check_heading(readme, ids):
+    """An entry README has one top-level heading, and it names the entry's public IDs.
+
+    Search engines read that heading as the title of the page, so the ID has to be in it.
+    """
+    fenced, headings = False, []
+    for line in readme.read_text().splitlines():
+        if line.lstrip().startswith(("```", "~~~")):
+            fenced = not fenced
+        elif not fenced and line.startswith("# "):
+            headings.append(line)
+    where = readme.relative_to(ROOT)
+    if len(headings) != 1:
+        sys.exit(f"{where}: expected one top-level '# ' heading, found {len(headings)}")
+    for identifier in ids:
+        if not identifier.islower() and identifier not in headings[0]:
+            sys.exit(f"{where}: the top-level heading must name {identifier}")
+
+
 def load():
     schema = json.loads((ROOT / "schemas/research-entry.schema.json").read_text())
     validator = Draft202012Validator(schema, format_checker=FormatChecker())
@@ -60,8 +81,11 @@ def load():
             sys.exit(f"{meta.relative_to(ROOT)} at {error.json_path}: {error.message}")
         if not meta.with_name("README.md").is_file():
             sys.exit(f"{meta.relative_to(ROOT)} requires an entry README.md")
+        check_heading(meta.with_name("README.md"), m["ids"])
         m["dir"] = meta.parent.name
-        m["entry_url"] = f"{REPO_URL}/tree/main/{quote(meta.parent.name)}"
+        # Link the README file, not the directory: github.com/robots.txt disallows /tree/ URLs,
+        # so search engines can read /blob/.../README.md but not the directory page.
+        m["entry_url"] = f"{REPO_URL}/blob/main/{quote(meta.parent.name)}/README.md"
         m["included"] = included(meta.parent)
         entries.append(m)
     entries.sort(key=lambda m: m["ids"][0])
@@ -77,7 +101,7 @@ def table(entries, with_severity):
     for m in entries:
         cvss = "—" if m["cvss"] is None else f"{m['cvss']:.1f}"
         sev = f" {severity(m['cvss'])} |" if with_severity else ""
-        rows.append(f"| [{'; '.join(m['ids'])}]({m['dir']}/) | {m['title']} | {cvss} |{sev} {m['included']} |")
+        rows.append(f"| [{'; '.join(m['ids'])}]({m['dir']}/README.md) | {m['title']} | {cvss} |{sev} {m['included']} |")
         if with_severity:
             rows[-1] += f" [Article]({m['writeup']}) |" if m["writeup"] else " — |"
     return "\n".join(rows)
@@ -95,7 +119,7 @@ def readme_block(entries):
     groups = {}
     for identifier in sorted(cves, key=lambda value: int(value.split("-")[2])):
         year = identifier.split("-")[1]
-        groups.setdefault(year, []).append(f"[{identifier}]({cves[identifier]}/)")
+        groups.setdefault(year, []).append(f"[{identifier}]({cves[identifier]}/README.md)")
     browse = ["<details>", f"<summary>Browse all {len(cves)} CVE IDs</summary>", ""]
     for year in sorted(groups, reverse=True):
         browse.extend([f"**{year}**", "", " ·\n".join(groups[year]), ""])
@@ -158,6 +182,10 @@ def main():
     for entry in entries:
         path = ROOT / entry["dir"] / "README.md"
         outputs[path] = replace_block(path, CITE_START, CITE_END, citation(entry), append=True)
+    for path, content in outputs.items():
+        if path.suffix == ".md" and len(content.encode()) > MAX_MARKDOWN_BYTES:
+            sys.exit(f"{path.relative_to(ROOT)} is over {MAX_MARKDOWN_BYTES} bytes: GitHub code search skips "
+                     "files over 350 KiB, so split it (INDEX.md can be split by year)")
     stale = [p for p, content in outputs.items() if not p.exists() or p.read_text() != content]
     names = ", ".join(str(p.relative_to(ROOT)) for p in stale)
     if args.check:

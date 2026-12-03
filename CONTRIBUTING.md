@@ -20,7 +20,7 @@ Use the [JSON Schema](schemas/research-entry.schema.json) as the format contract
 
 ## Generate and review
 
-1. Add or update the entry README and metadata. Keep the human-authored analysis outside the generated citation markers.
+1. Add or update the entry README and metadata. Keep the human-authored analysis outside the generated citation markers. Give the README exactly one top-level `#` heading that names every CVE, GHSA or ZDI-CAN ID of the entry: search engines read it as the title of the page, and the generator rejects an entry without it.
 2. Install the validator in your Python environment with `python3 -m pip install -r scripts/requirements.txt`.
 3. Run the following from the repository root.
 
@@ -34,6 +34,26 @@ Use the [JSON Schema](schemas/research-entry.schema.json) as the format contract
 
 ## Catalog and citations
 
-The root `index.json` has a numeric `schema_version` and an `entries` array, ordered by date added, newest first. Each record contains the entry metadata plus the directory name (`dir`) and absolute citation URL (`entry_url`). A paired study appears once and carries both identifiers. Entries awaiting a CVE appear in the catalog under their existing IDs.
+The root `index.json` has a numeric `schema_version` and an `entries` array, ordered by date added, newest first. Each record contains the entry metadata plus the directory name (`dir`) and absolute citation URL (`entry_url`), which points at the entry's `README.md`. A paired study appears once and carries both identifiers. Entries awaiting a CVE appear in the catalog under their existing IDs.
 
 To cite one study, copy **Cite this research** from its README. For a citation to the exact files examined, use GitHub's permalink for that revision. For the whole collection, see [CITATION.cff](CITATION.cff).
+
+## Links to entries
+
+Link to an entry's `README.md`, not to its directory: `CVE-2026-116779/README.md` in this repository, and `https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-116779/README.md` from anywhere else. GitHub serves a directory at a `/tree/` URL, and its `robots.txt` keeps search engines out of those, so a link to the directory leads them nowhere. The generated tables, the catalog and the citations already follow this.
+
+## After the merge
+
+On every push to `main`, the [publish workflow](.github/workflows/publish.yml) runs `scripts/sync_github.py`, which changes only what is out of date:
+
+- `releases` keeps one GitHub release per entry. Its name and notes come from `meta.json` and the files in the directory, so a corrected title or a newly added rule reaches the release on the next push. The tag is `research-` followed by the directory name. The prefix is deliberate: a tag named exactly like a directory makes `git log <directory>` ambiguous and makes `git checkout <directory>` switch to the tag.
+- `about` puts the newest CVE IDs into the repository topics and at the end of the description, where GitHub's repository search looks. Topics and description text set by hand are kept. This step needs a `REPO_ADMIN_TOKEN` secret, a fine-grained token for this repository alone with Administration write access, and is skipped while that secret is not set.
+
+To see what either step would do, without changing anything:
+
+```sh
+python3 scripts/sync_github.py releases --dry-run
+python3 scripts/sync_github.py about --dry-run
+```
+
+Without `--dry-run` the script runs only from a clean checkout of the commit on `main`, so that an entry still in progress is never announced.
