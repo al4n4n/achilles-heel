@@ -380,5 +380,5 @@ Part of [achilles-heel](https://github.com/al4n4n/achilles-heel), licensed under
 <!-- citation:start -->
 ## Cite this research
 
-> al4n4n (Dadb0d). Linux kernel ksmbd protocol dispatch race condition (ZDI-CAN-33774). *achilles-heel*, added 2026-10-24. <https://github.com/al4n4n/achilles-heel/tree/main/ZDI-CAN-33774>. [Research article](https://blog.al4n4n.com/ZDI-CAN-33774-ksmbd-Protocol-Dispatch-Race-Condition/).
+> al4n4n (Dadb0d). Linux kernel ksmbd protocol dispatch race condition (ZDI-CAN-33774). *achilles-heel*, added 2026-10-24. <https://github.com/al4n4n/achilles-heel/blob/main/ZDI-CAN-33774/README.md>. [Research article](https://blog.al4n4n.com/ZDI-CAN-33774-ksmbd-Protocol-Dispatch-Race-Condition/).
 <!-- citation:end -->

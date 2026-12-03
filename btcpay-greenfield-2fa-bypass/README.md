@@ -283,5 +283,5 @@ Part of [achilles-heel](https://github.com/al4n4n/achilles-heel), licensed under
 <!-- citation:start -->
 ## Cite this research
 
-> al4n4n (Dadb0d). BTCPay Server Greenfield API TOTP 2FA bypass (btcpay-greenfield-2fa-bypass). *achilles-heel*, added 2026-11-04. <https://github.com/al4n4n/achilles-heel/tree/main/btcpay-greenfield-2fa-bypass>. [Research article](https://blog.al4n4n.com/btcpay-greenfield-2fa-bypass/).
+> al4n4n (Dadb0d). BTCPay Server Greenfield API TOTP 2FA bypass (btcpay-greenfield-2fa-bypass). *achilles-heel*, added 2026-11-04. <https://github.com/al4n4n/achilles-heel/blob/main/btcpay-greenfield-2fa-bypass/README.md>. [Research article](https://blog.al4n4n.com/btcpay-greenfield-2fa-bypass/).
 <!-- citation:end -->

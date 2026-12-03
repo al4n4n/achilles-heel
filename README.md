@@ -11,16 +11,16 @@ The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. 
 
 | ID | Vulnerability | CVSS | Included |
 |---|---|---|---|
-| [CVE-2026-125615](CVE-2026-125615/) | Movable Type mt-wizard.cgi unauthenticated OS command execution | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
-| [CVE-2026-61500](CVE-2026-61500/) | Rejetto HFS session forgery via predictable cookie signing key | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
-| [CVE-2026-134401](CVE-2026-134401/) | Chrome Variations HTTP seed fallback: signed-seed replay and start-up denial of service | 9.6 | PoC · pcap · Suricata · raw evidence |
-| [CVE-2026-116779](CVE-2026-116779/) | FreeSWITCH SIP MESSAGE command execution | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
-| [CVE-2026-110186](CVE-2026-110186/) | Langflow code injection via pydoc scanner bypass | 9.8 | PoC · pcap · Suricata · Sigma |
-| [CVE-2026-118306](CVE-2026-118306/) | Chromium FileSystemAccessManagerImpl use-after-free | 9.6 | PoC · Suricata · Sigma |
-| [CVE-2026-58115](CVE-2026-58115/) | Siemens SIMATIC IoT2050 Node-RED unauthenticated root RCE | 10.0 | PoC · pcap · Suricata · Sigma |
-| [CVE-2026-98432](CVE-2026-98432/) | Linux kernel TCP/IPv4 race condition use-after-free | 9.8 | PoC · pcap · Suricata · Sigma |
-| [CVE-2026-102785](CVE-2026-102785/) | YOOtheme Pro image handler RCE | 10.0 | PoC · pcap · Suricata · Sigma |
-| [CVE-2026-115560](CVE-2026-115560/) | PHP session upload-progress serialize handler mismatch | 9.8 | PoC · Suricata · Sigma |
+| [CVE-2026-125615](CVE-2026-125615/README.md) | Movable Type mt-wizard.cgi unauthenticated OS command execution | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
+| [CVE-2026-61500](CVE-2026-61500/README.md) | Rejetto HFS session forgery via predictable cookie signing key | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
+| [CVE-2026-134401](CVE-2026-134401/README.md) | Chrome Variations HTTP seed fallback: signed-seed replay and start-up denial of service | 9.6 | PoC · pcap · Suricata · raw evidence |
+| [CVE-2026-116779](CVE-2026-116779/README.md) | FreeSWITCH SIP MESSAGE command execution | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
+| [CVE-2026-110186](CVE-2026-110186/README.md) | Langflow code injection via pydoc scanner bypass | 9.8 | PoC · pcap · Suricata · Sigma |
+| [CVE-2026-118306](CVE-2026-118306/README.md) | Chromium FileSystemAccessManagerImpl use-after-free | 9.6 | PoC · Suricata · Sigma |
+| [CVE-2026-58115](CVE-2026-58115/README.md) | Siemens SIMATIC IoT2050 Node-RED unauthenticated root RCE | 10.0 | PoC · pcap · Suricata · Sigma |
+| [CVE-2026-98432](CVE-2026-98432/README.md) | Linux kernel TCP/IPv4 race condition use-after-free | 9.8 | PoC · pcap · Suricata · Sigma |
+| [CVE-2026-102785](CVE-2026-102785/README.md) | YOOtheme Pro image handler RCE | 10.0 | PoC · pcap · Suricata · Sigma |
+| [CVE-2026-115560](CVE-2026-115560/README.md) | PHP session upload-progress serialize handler mismatch | 9.8 | PoC · Suricata · Sigma |
 
 CVSS is the score stated in each directory's README.
 
@@ -29,27 +29,27 @@ CVSS is the score stated in each directory's README.
 
 **2026**
 
-[CVE-2026-25253](CVE-2026-25253/) ·
-[CVE-2026-58115](CVE-2026-58115/) ·
-[CVE-2026-61500](CVE-2026-61500/) ·
-[CVE-2026-98432](CVE-2026-98432/) ·
-[CVE-2026-102785](CVE-2026-102785/) ·
-[CVE-2026-104007](CVE-2026-104007/) ·
-[CVE-2026-109618](CVE-2026-109618-and-CVE-2026-109619/) ·
-[CVE-2026-109619](CVE-2026-109618-and-CVE-2026-109619/) ·
-[CVE-2026-110186](CVE-2026-110186/) ·
-[CVE-2026-110264](CVE-2026-110264/) ·
-[CVE-2026-112403](CVE-2026-112403/) ·
-[CVE-2026-114938](CVE-2026-114938/) ·
-[CVE-2026-115560](CVE-2026-115560/) ·
-[CVE-2026-116779](CVE-2026-116779/) ·
-[CVE-2026-118306](CVE-2026-118306/) ·
-[CVE-2026-123874](CVE-2026-123874/) ·
-[CVE-2026-125350](CVE-2026-125350/) ·
-[CVE-2026-125615](CVE-2026-125615/) ·
-[CVE-2026-128067](CVE-2026-128067/) ·
-[CVE-2026-132825](CVE-2026-132825/) ·
-[CVE-2026-134401](CVE-2026-134401/)
+[CVE-2026-25253](CVE-2026-25253/README.md) ·
+[CVE-2026-58115](CVE-2026-58115/README.md) ·
+[CVE-2026-61500](CVE-2026-61500/README.md) ·
+[CVE-2026-98432](CVE-2026-98432/README.md) ·
+[CVE-2026-102785](CVE-2026-102785/README.md) ·
+[CVE-2026-104007](CVE-2026-104007/README.md) ·
+[CVE-2026-109618](CVE-2026-109618-and-CVE-2026-109619/README.md) ·
+[CVE-2026-109619](CVE-2026-109618-and-CVE-2026-109619/README.md) ·
+[CVE-2026-110186](CVE-2026-110186/README.md) ·
+[CVE-2026-110264](CVE-2026-110264/README.md) ·
+[CVE-2026-112403](CVE-2026-112403/README.md) ·
+[CVE-2026-114938](CVE-2026-114938/README.md) ·
+[CVE-2026-115560](CVE-2026-115560/README.md) ·
+[CVE-2026-116779](CVE-2026-116779/README.md) ·
+[CVE-2026-118306](CVE-2026-118306/README.md) ·
+[CVE-2026-123874](CVE-2026-123874/README.md) ·
+[CVE-2026-125350](CVE-2026-125350/README.md) ·
+[CVE-2026-125615](CVE-2026-125615/README.md) ·
+[CVE-2026-128067](CVE-2026-128067/README.md) ·
+[CVE-2026-132825](CVE-2026-132825/README.md) ·
+[CVE-2026-134401](CVE-2026-134401/README.md)
 
 </details>
 
@@ -104,7 +104,7 @@ If you share, publish or build on anything from this repository (code, captures,
 
 > al4n4n (Dadb0d), achilles-heel, https://github.com/al4n4n/achilles-heel
 
-When you use a single directory, link to that directory, for example `https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-116779`. If you adapt the material, say that you changed it. GitHub's "Cite this repository" button gives the same credit, from [CITATION.cff](CITATION.cff).
+When you use a single directory, link to its README, for example `https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-116779/README.md`. If you adapt the material, say that you changed it. GitHub's "Cite this repository" button gives the same credit, from [CITATION.cff](CITATION.cff).
 
 ## License
 
