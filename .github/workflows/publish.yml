@@ -2,6 +2,10 @@ name: publish
 
 # After every push to main: one GitHub release per entry, and the newest CVE IDs in the
 # repository topics and description. Both steps only change what is out of date.
+#
+# These jobs hold tokens that can change the repository, so they install nothing: the script
+# reads the committed index.json and uses only the Python standard library. Whether index.json
+# is current is the check workflow's job.
 
 on:
   push:
@@ -22,13 +26,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Install metadata validator
-        run: |
-          python3 -m venv "$RUNNER_TEMP/catalog-env"
-          "$RUNNER_TEMP/catalog-env/bin/pip" install -r scripts/requirements.txt
-          echo "$RUNNER_TEMP/catalog-env/bin" >> "$GITHUB_PATH"
-      - name: Catalogs are current
-        run: python3 scripts/build_index.py --check
+        with:
+          persist-credentials: false
       - name: One release per entry
         env:
           GH_TOKEN: ${{ github.token }}
@@ -36,20 +35,17 @@ jobs:
 
   about:
     runs-on: ubuntu-24.04
+    # The token lives in this environment, which only runs on main may use.
+    environment: repo-settings
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Install metadata validator
-        run: |
-          python3 -m venv "$RUNNER_TEMP/catalog-env"
-          "$RUNNER_TEMP/catalog-env/bin/pip" install -r scripts/requirements.txt
-          echo "$RUNNER_TEMP/catalog-env/bin" >> "$GITHUB_PATH"
-      - name: Catalogs are current
-        run: python3 scripts/build_index.py --check
+        with:
+          persist-credentials: false
       - name: Newest CVE IDs in topics and description
         env:
           # Topics and the description are repository settings, which the workflow's own token
           # cannot change. This needs a fine-grained token for this repository alone with
-          # Administration write access, stored as the REPO_ADMIN_TOKEN secret.
+          # Administration write access, stored as the environment's REPO_ADMIN_TOKEN secret.
           GH_TOKEN: ${{ secrets.REPO_ADMIN_TOKEN }}
         run: |
           if [ -z "$GH_TOKEN" ]; then

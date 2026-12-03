@@ -47,7 +47,9 @@ Link to an entry's `README.md`, not to its directory: `CVE-2026-116779/README.md
 On every push to `main`, the [publish workflow](.github/workflows/publish.yml) runs `scripts/sync_github.py`, which changes only what is out of date:
 
 - `releases` keeps one GitHub release per entry. Its name and notes come from `meta.json` and the files in the directory, so a corrected title or a newly added rule reaches the release on the next push. The tag is `research-` followed by the directory name. The prefix is deliberate: a tag named exactly like a directory makes `git log <directory>` ambiguous and makes `git checkout <directory>` switch to the tag.
-- `about` puts the newest CVE IDs into the repository topics and at the end of the description, where GitHub's repository search looks. Topics and description text set by hand are kept. This step needs a `REPO_ADMIN_TOKEN` secret, a fine-grained token for this repository alone with Administration write access, and is skipped while that secret is not set.
+- `about` puts the newest CVE IDs into the repository topics and at the end of the description, where GitHub's repository search looks. Topics and description text set by hand are kept. This step needs a fine-grained token for this repository alone with Administration write access, stored as the `REPO_ADMIN_TOKEN` secret of the `repo-settings` environment. Only runs on `main` may use that environment. The step is skipped while the secret is not set.
+
+The script reads `index.json` and uses only the Python standard library, and the workflow installs nothing: a job that holds a token able to change the repository must not run code installed from PyPI. Keep it that way when changing either file.
 
 To see what either step would do, without changing anything:
 

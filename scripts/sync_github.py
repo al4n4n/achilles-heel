@@ -10,6 +10,9 @@ Usage: python3 scripts/sync_github.py {about,releases} [--dry-run]
 Calls the GitHub API through the gh CLI, as whoever gh is logged in as (GH_TOKEN in CI).
 "about" needs repository Administration write access; "releases" needs Contents write.
 Without --dry-run it runs only from a clean checkout of the commit on main.
+
+It reads index.json, which the check workflow keeps in step with the metadata, and uses only
+the standard library: the job that holds a token must not run code installed from PyPI.
 """
 import argparse
 import json
@@ -18,7 +21,7 @@ import subprocess
 import sys
 import time
 
-from build_index import REPO_URL, ROOT, load, severity
+from build_index import REPO_URL, ROOT, included, severity
 
 REPO = REPO_URL.removeprefix("https://github.com/")
 MAX_TOPICS = 20  # GitHub's limit per repository
@@ -47,6 +50,12 @@ def require_published_checkout():
         sys.exit("the working tree has uncommitted or untracked files: publish from a clean checkout of main")
     if git("rev-parse", "HEAD") != gh("GET", f"repos/{REPO}/commits/main")["sha"]:
         sys.exit("HEAD is not the commit on main: publish from a clean checkout of main")
+
+
+def load():
+    """The published entries, newest first, as the catalog lists them."""
+    catalog = json.loads((ROOT / "index.json").read_text())
+    return [dict(entry, included=included(ROOT / entry["dir"])) for entry in catalog["entries"]]
 
 
 def plan_about(entries, topics, description):
