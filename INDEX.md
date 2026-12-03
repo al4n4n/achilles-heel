@@ -1,6 +1,6 @@
 # Index
 
-All 24 research entries in this repository, most recently added first.
+All 25 research entries in this repository, most recently added first.
 
 CVSS is the score stated in each directory's README; severity follows the CVSS v3 rating scale; "—" means no score is stated.
 
@@ -9,6 +9,7 @@ CVSS is the score stated in each directory's README; severity follows the CVSS v
 | ID | Vulnerability | CVSS | Severity | Included | Write-up |
 |---|---|---|---|---|---|
 | [CVE-2026-134815](CVE-2026-134815/README.md) | simple-git --exec argument injection in listRemote() leading to command execution | 9.2 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-134815-simple-git-Exec-Argument-Injection/) |
+| [CVE-2026-136716](CVE-2026-136716/README.md) | Drupal core installer access bypass: anonymous login as user 1 on an unfinished install | 9.8 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-136716-Drupal-Installer-Site-Takeover/) |
 | [CVE-2026-125615](CVE-2026-125615/README.md) | Movable Type mt-wizard.cgi unauthenticated OS command execution | 9.8 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-125615-Movable-Type-Wizard-Command-Injection/) |
 | [CVE-2026-61500](CVE-2026-61500/README.md) | Rejetto HFS session forgery via predictable cookie signing key | 9.8 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-61500-Rejetto-HFS-Session-Forgery-Predictable-Signing-Key/) |
 | [CVE-2026-134401](CVE-2026-134401/README.md) | Chrome Variations HTTP seed fallback: signed-seed replay and start-up denial of service | 9.6 | Critical | PoC · pcap · Suricata · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-134401-Chrome-Variations-HTTP-Seed-Fallback/) |
