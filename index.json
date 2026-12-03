@@ -3,6 +3,23 @@
   "entries": [
     {
       "ids": [
+        "CVE-2026-125615"
+      ],
+      "title": "Movable Type mt-wizard.cgi unauthenticated OS command execution",
+      "added": "2026-12-02",
+      "cvss": 9.8,
+      "type": "network-service",
+      "authors": [
+        "al4n4n (Dadb0d)"
+      ],
+      "writeup": "https://blog.al4n4n.com/CVE-2026-125615-Movable-Type-Wizard-Command-Injection/",
+      "affected_product": "Movable Type",
+      "rce_achieved": true,
+      "dir": "CVE-2026-125615",
+      "entry_url": "https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-125615"
+    },
+    {
+      "ids": [
         "CVE-2026-61500"
       ],
       "title": "Rejetto HFS session forgery via predictable cookie signing key",
