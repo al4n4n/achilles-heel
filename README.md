@@ -7,10 +7,11 @@ Each directory covers one vulnerability, or a pair disclosed together: a local l
 ## Latest critical research
 
 <!-- research-table:start -->
-The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. All 27 entries, every severity: [INDEX.md](INDEX.md).
+The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. All 28 entries, every severity: [INDEX.md](INDEX.md).
 
 | ID | Vulnerability | CVSS | Included |
 |---|---|---|---|
+| [CVE-2026-140097](CVE-2026-140097/README.md) | Vite dev server unauthenticated code execution via unescaped virtual module id | 9.1 | PoC · pcap · Suricata · raw evidence |
 | [CVE-2026-97631](CVE-2026-97631/README.md) | EDK II PXE Base Code ICMP error buffer overflow leading to pre-boot code execution | 9.5 | PoC · pcap · Suricata · raw evidence |
 | [CVE-2026-134815](CVE-2026-134815/README.md) | simple-git --exec argument injection in listRemote() leading to command execution | 9.2 | PoC · pcap · Suricata · Sigma · raw evidence |
 | [CVE-2026-136716](CVE-2026-136716/README.md) | Drupal core installer access bypass: anonymous login as user 1 on an unfinished install | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
@@ -20,12 +21,11 @@ The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. 
 | [CVE-2026-116779](CVE-2026-116779/README.md) | FreeSWITCH SIP MESSAGE command execution | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
 | [CVE-2026-110186](CVE-2026-110186/README.md) | Langflow code injection via pydoc scanner bypass | 9.8 | PoC · pcap · Suricata · Sigma |
 | [CVE-2026-118306](CVE-2026-118306/README.md) | Chromium FileSystemAccessManagerImpl use-after-free | 9.6 | PoC · Suricata · Sigma |
-| [CVE-2026-58115](CVE-2026-58115/README.md) | Siemens SIMATIC IoT2050 Node-RED unauthenticated root RCE | 10.0 | PoC · pcap · Suricata · Sigma |
 
 CVSS is the score stated in each directory's README.
 
 <details>
-<summary>Browse all 25 CVE IDs</summary>
+<summary>Browse all 26 CVE IDs</summary>
 
 **2026**
 
@@ -53,7 +53,8 @@ CVSS is the score stated in each directory's README.
 [CVE-2026-132825](CVE-2026-132825/README.md) ·
 [CVE-2026-134401](CVE-2026-134401/README.md) ·
 [CVE-2026-134815](CVE-2026-134815/README.md) ·
-[CVE-2026-136716](CVE-2026-136716/README.md)
+[CVE-2026-136716](CVE-2026-136716/README.md) ·
+[CVE-2026-140097](CVE-2026-140097/README.md)
 
 </details>
 
