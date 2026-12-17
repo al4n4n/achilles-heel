@@ -11,7 +11,7 @@ The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. 
 
 | ID | Vulnerability | CVSS | Included |
 |---|---|---|---|
-| [CVE-2026-130526](CVE-2026-130526/README.md) | Adobe ColdFusion XSLT stylesheet XXE: unauthenticated file read through XmlTransform() and XmlSearch() host pages | 10.0 | PoC · pcap · Suricata · Sigma · raw evidence |
+| [CVE-2026-130526](CVE-2026-130526/README.md) | Adobe ColdFusion XSLT stylesheet XXE: unauthenticated code execution through a Model-Glue 3 application | 10.0 | PoC · pcap · Suricata · Sigma · raw evidence |
 | [CVE-2026-140097](CVE-2026-140097/README.md) | Vite dev server unauthenticated code execution via unescaped virtual module id | 9.1 | PoC · pcap · Suricata · raw evidence |
 | [CVE-2026-97631](CVE-2026-97631/README.md) | EDK II PXE Base Code ICMP error buffer overflow leading to pre-boot code execution | 9.5 | PoC · pcap · Suricata · raw evidence |
 | [CVE-2026-134815](CVE-2026-134815/README.md) | simple-git --exec argument injection in listRemote() leading to command execution | 9.2 | PoC · pcap · Suricata · Sigma · raw evidence |

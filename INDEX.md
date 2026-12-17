@@ -8,7 +8,7 @@ CVSS is the score stated in each directory's README; severity follows the CVSS v
 
 | ID | Vulnerability | CVSS | Severity | Included | Write-up |
 |---|---|---|---|---|---|
-| [CVE-2026-130526](CVE-2026-130526/README.md) | Adobe ColdFusion XSLT stylesheet XXE: unauthenticated file read through XmlTransform() and XmlSearch() host pages | 10.0 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-130526-ColdFusion-XSLT-Stylesheet-XXE/) |
+| [CVE-2026-130526](CVE-2026-130526/README.md) | Adobe ColdFusion XSLT stylesheet XXE: unauthenticated code execution through a Model-Glue 3 application | 10.0 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-130526-ColdFusion-XSLT-Stylesheet-XXE/) |
 | [CVE-2026-140097](CVE-2026-140097/README.md) | Vite dev server unauthenticated code execution via unescaped virtual module id | 9.1 | Critical | PoC · pcap · Suricata · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-140097-Vite-Dev-Server-Virtual-Module-Code-Injection/) |
 | [CVE-2026-120506](CVE-2026-120506/README.md) | orjson NumPy float64 serialization heap buffer overflow: unauthenticated worker crash and heap address leak via FastAPI ORJSONResponse | — | — | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-120506-orjson-NumPy-Float64-Heap-Buffer-Overflow/) |
 | [CVE-2026-97631](CVE-2026-97631/README.md) | EDK II PXE Base Code ICMP error buffer overflow leading to pre-boot code execution | 9.5 | Critical | PoC · pcap · Suricata · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-97631-EDK-II-PXE-ICMP-Error-Overflow-Pre-Boot-RCE/) |

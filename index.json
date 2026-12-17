@@ -5,7 +5,7 @@
       "ids": [
         "CVE-2026-130526"
       ],
-      "title": "Adobe ColdFusion XSLT stylesheet XXE: unauthenticated file read through XmlTransform() and XmlSearch() host pages",
+      "title": "Adobe ColdFusion XSLT stylesheet XXE: unauthenticated code execution through a Model-Glue 3 application",
       "added": "2026-12-16",
       "cvss": 10.0,
       "type": "library",
@@ -14,7 +14,7 @@
       ],
       "writeup": "https://blog.al4n4n.com/CVE-2026-130526-ColdFusion-XSLT-Stylesheet-XXE/",
       "affected_product": "Adobe ColdFusion",
-      "rce_achieved": false,
+      "rce_achieved": true,
       "dir": "CVE-2026-130526",
       "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-130526/README.md"
     },
