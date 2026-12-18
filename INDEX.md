@@ -1,6 +1,6 @@
 # Index
 
-All 26 research entries in this repository, most recently added first.
+All 30 research entries in this repository, most recently added first.
 
 CVSS is the score stated in each directory's README; severity follows the CVSS v3 rating scale; "—" means no score is stated.
 
@@ -9,6 +9,10 @@ CVSS is the score stated in each directory's README; severity follows the CVSS v
 | ID | Vulnerability | CVSS | Severity | Included | Write-up |
 |---|---|---|---|---|---|
 | [CVE-2026-127507](CVE-2026-127507/README.md) | Oracle Database XML DB (XDB) pre-auth out-of-bounds write in qmhParseAuth: unauthenticated shared server crash through the listener port | 9.8 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-127507-Oracle-XML-DB-Pre-Auth-Out-of-Bounds-Write/) |
+| [CVE-2026-130526](CVE-2026-130526/README.md) | Adobe ColdFusion XSLT stylesheet XXE: unauthenticated code execution through a Model-Glue 3 application | 10.0 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-130526-ColdFusion-XSLT-Stylesheet-XXE/) |
+| [CVE-2026-140097](CVE-2026-140097/README.md) | Vite dev server unauthenticated code execution via unescaped virtual module id | 9.1 | Critical | PoC · pcap · Suricata · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-140097-Vite-Dev-Server-Virtual-Module-Code-Injection/) |
+| [CVE-2026-120506](CVE-2026-120506/README.md) | orjson NumPy float64 serialization heap buffer overflow: unauthenticated worker crash and heap address leak via FastAPI ORJSONResponse | — | — | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-120506-orjson-NumPy-Float64-Heap-Buffer-Overflow/) |
+| [CVE-2026-97631](CVE-2026-97631/README.md) | EDK II PXE Base Code ICMP error buffer overflow leading to pre-boot code execution | 9.5 | Critical | PoC · pcap · Suricata · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-97631-EDK-II-PXE-ICMP-Error-Overflow-Pre-Boot-RCE/) |
 | [CVE-2026-134815](CVE-2026-134815/README.md) | simple-git --exec argument injection in listRemote() leading to command execution | 9.2 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-134815-simple-git-Exec-Argument-Injection/) |
 | [CVE-2026-136716](CVE-2026-136716/README.md) | Drupal core installer access bypass: anonymous login as user 1 on an unfinished install | 9.8 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-136716-Drupal-Installer-Site-Takeover/) |
 | [CVE-2026-125615](CVE-2026-125615/README.md) | Movable Type mt-wizard.cgi unauthenticated OS command execution | 9.8 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-125615-Movable-Type-Wizard-Command-Injection/) |

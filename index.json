@@ -20,6 +20,74 @@
     },
     {
       "ids": [
+        "CVE-2026-130526"
+      ],
+      "title": "Adobe ColdFusion XSLT stylesheet XXE: unauthenticated code execution through a Model-Glue 3 application",
+      "added": "2026-12-16",
+      "cvss": 10.0,
+      "type": "library",
+      "authors": [
+        "al4n4n (Dadb0d)"
+      ],
+      "writeup": "https://blog.al4n4n.com/CVE-2026-130526-ColdFusion-XSLT-Stylesheet-XXE/",
+      "affected_product": "Adobe ColdFusion",
+      "rce_achieved": true,
+      "dir": "CVE-2026-130526",
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-130526/README.md"
+    },
+    {
+      "ids": [
+        "CVE-2026-140097"
+      ],
+      "title": "Vite dev server unauthenticated code execution via unescaped virtual module id",
+      "added": "2026-12-14",
+      "cvss": 9.1,
+      "type": "network-service",
+      "authors": [
+        "al4n4n (Dadb0d)"
+      ],
+      "writeup": "https://blog.al4n4n.com/CVE-2026-140097-Vite-Dev-Server-Virtual-Module-Code-Injection/",
+      "affected_product": "Vite",
+      "rce_achieved": true,
+      "dir": "CVE-2026-140097",
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-140097/README.md"
+    },
+    {
+      "ids": [
+        "CVE-2026-120506"
+      ],
+      "title": "orjson NumPy float64 serialization heap buffer overflow: unauthenticated worker crash and heap address leak via FastAPI ORJSONResponse",
+      "added": "2026-12-13",
+      "cvss": null,
+      "type": "library",
+      "authors": [
+        "al4n4n (Dadb0d)"
+      ],
+      "writeup": "https://blog.al4n4n.com/CVE-2026-120506-orjson-NumPy-Float64-Heap-Buffer-Overflow/",
+      "affected_product": "orjson",
+      "rce_achieved": false,
+      "dir": "CVE-2026-120506",
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-120506/README.md"
+    },
+    {
+      "ids": [
+        "CVE-2026-97631"
+      ],
+      "title": "EDK II PXE Base Code ICMP error buffer overflow leading to pre-boot code execution",
+      "added": "2026-12-06",
+      "cvss": 9.5,
+      "type": "firmware",
+      "authors": [
+        "al4n4n (Dadb0d)"
+      ],
+      "writeup": "https://blog.al4n4n.com/CVE-2026-97631-EDK-II-PXE-ICMP-Error-Overflow-Pre-Boot-RCE/",
+      "affected_product": "TianoCore EDK II",
+      "rce_achieved": true,
+      "dir": "CVE-2026-97631",
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-97631/README.md"
+    },
+    {
+      "ids": [
         "CVE-2026-134815"
       ],
       "title": "simple-git --exec argument injection in listRemote() leading to command execution",
