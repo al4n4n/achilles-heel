@@ -3,6 +3,23 @@
   "entries": [
     {
       "ids": [
+        "CVE-2026-127507"
+      ],
+      "title": "Oracle Database XML DB (XDB) pre-auth out-of-bounds write in qmhParseAuth: unauthenticated shared server crash through the listener port",
+      "added": "2026-12-17",
+      "cvss": 9.8,
+      "type": "network-service",
+      "authors": [
+        "al4n4n (Dadb0d)"
+      ],
+      "writeup": "https://blog.al4n4n.com/CVE-2026-127507-Oracle-XML-DB-Pre-Auth-Out-of-Bounds-Write/",
+      "affected_product": "Oracle Database Server",
+      "rce_achieved": false,
+      "dir": "CVE-2026-127507",
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-127507/README.md"
+    },
+    {
+      "ids": [
         "CVE-2026-130526"
       ],
       "title": "Adobe ColdFusion XSLT stylesheet XXE: unauthenticated code execution through a Model-Glue 3 application",
