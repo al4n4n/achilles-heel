@@ -1,6 +1,6 @@
 # Index
 
-All 30 research entries in this repository, most recently added first.
+All 31 research entries in this repository, most recently added first.
 
 CVSS is the score stated in each directory's README; severity follows the CVSS v3 rating scale; "—" means no score is stated.
 
@@ -8,6 +8,7 @@ CVSS is the score stated in each directory's README; severity follows the CVSS v
 
 | ID | Vulnerability | CVSS | Severity | Included | Write-up |
 |---|---|---|---|---|---|
+| [CVE-2026-143945](CVE-2026-143945/README.md) | Node.js 26 V8 JSON parser use-after-free: unauthenticated process crash through two pipelined requests with deeply nested JSON | 9.8 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-143945-Nodejs-V8-JSON-Parser-Use-After-Free/) |
 | [CVE-2026-127507](CVE-2026-127507/README.md) | Oracle Database XML DB (XDB) pre-auth out-of-bounds write in qmhParseAuth: unauthenticated shared server crash through the listener port | 9.8 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-127507-Oracle-XML-DB-Pre-Auth-Out-of-Bounds-Write/) |
 | [CVE-2026-130526](CVE-2026-130526/README.md) | Adobe ColdFusion XSLT stylesheet XXE: unauthenticated code execution through a Model-Glue 3 application | 10.0 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-130526-ColdFusion-XSLT-Stylesheet-XXE/) |
 | [CVE-2026-140097](CVE-2026-140097/README.md) | Vite dev server unauthenticated code execution via unescaped virtual module id | 9.1 | Critical | PoC · pcap · Suricata · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-140097-Vite-Dev-Server-Virtual-Module-Code-Injection/) |
