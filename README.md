@@ -7,25 +7,66 @@ Each directory covers one vulnerability, or a pair disclosed together: a local l
 ## Latest critical research
 
 <!-- research-table:start -->
-The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. All 18 entries, every severity: [INDEX.md](INDEX.md).
+The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. All 32 entries, every severity: [INDEX.md](INDEX.md).
 
 | ID | Vulnerability | CVSS | Included |
 |---|---|---|---|
-| [CVE-2026-129433](CVE-2026-129433/) | Dokploy backup command injection via serviceName | 9.9 | Suricata · Sigma · raw evidence |
-| [CVE-2026-116779](CVE-2026-116779/) | FreeSWITCH SIP MESSAGE command execution | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
-| [CVE-2026-110186](CVE-2026-110186/) | Langflow code injection via pydoc scanner bypass | 9.8 | PoC · pcap · Suricata · Sigma |
-| [CVE-2026-118306](CVE-2026-118306/) | Chromium FileSystemAccessManagerImpl use-after-free | 9.6 | PoC · Suricata · Sigma |
-| [CVE-2026-58115](CVE-2026-58115/) | Siemens SIMATIC IoT2050 Node-RED unauthenticated root RCE | 10.0 | PoC · pcap · Suricata · Sigma |
-| [CVE-2026-98432](CVE-2026-98432/) | Linux kernel TCP/IPv4 race condition use-after-free | 9.8 | PoC · pcap · Suricata · Sigma |
-| [CVE-2026-102785](CVE-2026-102785/) | YOOtheme Pro image handler RCE | 10.0 | PoC · pcap · Suricata · Sigma |
-| [CVE-2026-115560](CVE-2026-115560/) | PHP session upload-progress serialize handler mismatch | 9.8 | PoC · Suricata · Sigma |
-| [ZDI-CAN-33549](ZDI-CAN-33549/) | Linux kernel ksmbd SMB Direct integer underflow | 9.0 | PoC · Suricata · Sigma |
-| [ZDI-CAN-33774](ZDI-CAN-33774/) | Linux kernel ksmbd protocol dispatch race condition | 9.0 | PoC · Suricata · Sigma |
+| [CVE-2026-143945](CVE-2026-143945/README.md) | Node.js 26 V8 JSON parser use-after-free: unauthenticated process crash through two pipelined requests with deeply nested JSON | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
+| [CVE-2026-127507](CVE-2026-127507/README.md) | Oracle Database XML DB (XDB) pre-auth out-of-bounds write in qmhParseAuth: unauthenticated shared server crash through the listener port | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
+| [CVE-2026-130526](CVE-2026-130526/README.md) | Adobe ColdFusion XSLT stylesheet XXE: unauthenticated code execution through a Model-Glue 3 application | 10.0 | PoC · pcap · Suricata · Sigma · raw evidence |
+| [CVE-2026-140097](CVE-2026-140097/README.md) | Vite dev server unauthenticated code execution via unescaped virtual module id | 9.1 | PoC · pcap · Suricata · raw evidence |
+| [CVE-2026-97631](CVE-2026-97631/README.md) | EDK II PXE Base Code ICMP error buffer overflow leading to pre-boot code execution | 9.5 | PoC · pcap · Suricata · raw evidence |
+| [CVE-2026-134815](CVE-2026-134815/README.md) | simple-git --exec argument injection in listRemote() leading to command execution | 9.2 | PoC · pcap · Suricata · Sigma · raw evidence |
+| [CVE-2026-136716](CVE-2026-136716/README.md) | Drupal core installer access bypass: anonymous login as user 1 on an unfinished install | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
+| [CVE-2026-125615](CVE-2026-125615/README.md) | Movable Type mt-wizard.cgi unauthenticated OS command execution | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
+| [CVE-2026-61500](CVE-2026-61500/README.md) | Rejetto HFS session forgery via predictable cookie signing key | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
+| [CVE-2026-134401](CVE-2026-134401/README.md) | Chrome Variations HTTP seed fallback: signed-seed replay and start-up denial of service | 9.6 | PoC · pcap · Suricata · raw evidence |
 
 CVSS is the score stated in each directory's README.
+
+<details>
+<summary>Browse all 30 CVE IDs</summary>
+
+**2026**
+
+[CVE-2026-25253](CVE-2026-25253/README.md) ·
+[CVE-2026-58115](CVE-2026-58115/README.md) ·
+[CVE-2026-61500](CVE-2026-61500/README.md) ·
+[CVE-2026-97631](CVE-2026-97631/README.md) ·
+[CVE-2026-98432](CVE-2026-98432/README.md) ·
+[CVE-2026-102785](CVE-2026-102785/README.md) ·
+[CVE-2026-104007](CVE-2026-104007/README.md) ·
+[CVE-2026-109618](CVE-2026-109618-and-CVE-2026-109619/README.md) ·
+[CVE-2026-109619](CVE-2026-109618-and-CVE-2026-109619/README.md) ·
+[CVE-2026-110186](CVE-2026-110186/README.md) ·
+[CVE-2026-110264](CVE-2026-110264/README.md) ·
+[CVE-2026-112403](CVE-2026-112403/README.md) ·
+[CVE-2026-114938](CVE-2026-114938/README.md) ·
+[CVE-2026-115560](CVE-2026-115560/README.md) ·
+[CVE-2026-116779](CVE-2026-116779/README.md) ·
+[CVE-2026-118306](CVE-2026-118306/README.md) ·
+[CVE-2026-120506](CVE-2026-120506/README.md) ·
+[CVE-2026-123874](CVE-2026-123874/README.md) ·
+[CVE-2026-125350](CVE-2026-125350/README.md) ·
+[CVE-2026-125615](CVE-2026-125615/README.md) ·
+[CVE-2026-127507](CVE-2026-127507/README.md) ·
+[CVE-2026-128067](CVE-2026-128067/README.md) ·
+[CVE-2026-129433](CVE-2026-129433/README.md) ·
+[CVE-2026-130526](CVE-2026-130526/README.md) ·
+[CVE-2026-132825](CVE-2026-132825/README.md) ·
+[CVE-2026-134401](CVE-2026-134401/README.md) ·
+[CVE-2026-134815](CVE-2026-134815/README.md) ·
+[CVE-2026-136716](CVE-2026-136716/README.md) ·
+[CVE-2026-140097](CVE-2026-140097/README.md) ·
+[CVE-2026-143945](CVE-2026-143945/README.md)
+
+</details>
+
 <!-- research-table:end -->
 
 Write-ups for each are on [blog.al4n4n.com](https://blog.al4n4n.com).
+
+Browse the [research index](INDEX.md) or download the [machine-readable catalog](index.json). Each entry includes a citation at the end of its README. See the [contributor guide](CONTRIBUTING.md) to add or update an entry.
 
 ## Getting started
 
@@ -42,7 +83,7 @@ Then follow that directory's README. Most follow the same layout:
 - `capture/`: the network capture of the attack
 - `detection/`: Suricata, Sigma or YARA rules, for education only
 - `evidence/`: the raw output of every run behind each claim (newer directories)
-- `meta.json`: ID, title, date added to this repository and CVSS, used to build [INDEX.md](INDEX.md)
+- `meta.json`: research metadata used to generate the catalogs and entry citation
 
 Run the labs and PoCs only against targets you set up yourself, ideally in a disposable virtual machine: several of them crash their target on purpose.
 
@@ -72,7 +113,7 @@ If you share, publish or build on anything from this repository (code, captures,
 
 > al4n4n (Dadb0d), achilles-heel, https://github.com/al4n4n/achilles-heel
 
-When you use a single directory, link to that directory, for example `https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-116779`. If you adapt the material, say that you changed it. GitHub's "Cite this repository" button gives the same credit, from [CITATION.cff](CITATION.cff).
+When you use a single directory, link to its README, for example `https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-116779/README.md`. If you adapt the material, say that you changed it. GitHub's "Cite this repository" button gives the same credit, from [CITATION.cff](CITATION.cff).
 
 ## License
 
