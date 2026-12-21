@@ -1,6 +1,6 @@
 # Index
 
-All 31 research entries in this repository, most recently added first.
+All 32 research entries in this repository, most recently added first.
 
 CVSS is the score stated in each directory's README; severity follows the CVSS v3 rating scale; "—" means no score is stated.
 
@@ -23,6 +23,7 @@ CVSS is the score stated in each directory's README; severity follows the CVSS v
 | [CVE-2026-114938](CVE-2026-114938/README.md) | OpenJDK HotSpot AVX-512 Base64 decode heap overflow via HTTP Basic auth | 8.1 | High | PoC · pcap · Suricata · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-114938-Java4Shell-AVX512-Base64-Heap-Overflow/) |
 | [CVE-2026-104007](CVE-2026-104007/README.md) | LibreOffice JDBC driver code execution via pivot table ODB fetch | 8.5 | High | PoC · pcap · Suricata · YARA · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-104007-LibreOffice-JDBC-Pivot-Table-RCE/) |
 | [CVE-2026-123874](CVE-2026-123874/README.md) | Node.js HTTP/2 use-after-free via respondWithFile stream reset | 7.5 | High | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-123874-Node-HTTP2-Use-After-Free/) |
+| [CVE-2026-129433](CVE-2026-129433/README.md) | Dokploy backup command injection via serviceName | 9.9 | Critical | Suricata · Sigma · raw evidence | — |
 | [CVE-2026-128067](CVE-2026-128067/README.md) | Pillow libtiff encoder heap buffer overflow via geometry tag overrides | 8.4 | High | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-128067-Pillow-libtiff-Heap-Buffer-Overflow/) |
 | [CVE-2026-116779](CVE-2026-116779/README.md) | FreeSWITCH SIP MESSAGE command execution | 9.8 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-116779-FreeSWITCH-SIP-MESSAGE-Command-Execution/) |
 | [CVE-2026-125350](CVE-2026-125350/README.md) | Chrome libxslt use-after-free in the pattern match cache | 8.8 | High | PoC · pcap · Suricata · YARA · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-125350-Chrome-libxslt-UAF-Pattern-Cache-Reentrancy/) |

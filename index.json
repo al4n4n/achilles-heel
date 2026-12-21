@@ -257,6 +257,22 @@
       "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-123874/README.md"
     },
     {
+      "added": "2026-11-16",
+      "cvss": 9.9,
+      "ids": [
+        "CVE-2026-129433"
+      ],
+      "title": "Dokploy backup command injection via serviceName",
+      "authors": [
+        "szzxli"
+      ],
+      "writeup": null,
+      "affected_product": "Dokploy",
+      "rce_achieved": false,
+      "dir": "CVE-2026-129433",
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-129433/README.md"
+    },
+    {
       "ids": [
         "CVE-2026-128067"
       ],
