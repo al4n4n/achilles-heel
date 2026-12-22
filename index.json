@@ -3,6 +3,23 @@
   "entries": [
     {
       "ids": [
+        "CVE-2026-151084"
+      ],
+      "title": "ExifTool GetValue eval injection through GitLab image upload: code execution as git for a regular authenticated account",
+      "added": "2026-12-22",
+      "cvss": 9.8,
+      "type": "library",
+      "authors": [
+        "al4n4n (Dadb0d)"
+      ],
+      "writeup": "https://blog.al4n4n.com/CVE-2026-151084-GitLab-ExifTool-Eval-Injection/",
+      "affected_product": "Image::ExifTool",
+      "rce_achieved": true,
+      "dir": "CVE-2026-151084",
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-151084/README.md"
+    },
+    {
+      "ids": [
         "CVE-2026-143945"
       ],
       "title": "Node.js 26 V8 JSON parser use-after-free: unauthenticated code execution over HTTP through an endpoint that echoes parsed JSON",

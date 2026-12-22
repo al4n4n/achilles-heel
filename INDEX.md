@@ -1,6 +1,6 @@
 # Index
 
-All 31 research entries in this repository, most recently added first.
+All 32 research entries in this repository, most recently added first.
 
 CVSS is the score stated in each directory's README; severity follows the CVSS v3 rating scale; "—" means no score is stated.
 
@@ -8,6 +8,7 @@ CVSS is the score stated in each directory's README; severity follows the CVSS v
 
 | ID | Vulnerability | CVSS | Severity | Included | Write-up |
 |---|---|---|---|---|---|
+| [CVE-2026-151084](CVE-2026-151084/README.md) | ExifTool GetValue eval injection through GitLab image upload: code execution as git for a regular authenticated account | 9.8 | Critical | PoC · pcap · Suricata · YARA · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-151084-GitLab-ExifTool-Eval-Injection/) |
 | [CVE-2026-143945](CVE-2026-143945/README.md) | Node.js 26 V8 JSON parser use-after-free: unauthenticated code execution over HTTP through an endpoint that echoes parsed JSON | 9.8 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-143945-Nodejs-V8-JSON-Parser-Use-After-Free/) |
 | [CVE-2026-127507](CVE-2026-127507/README.md) | Oracle Database XML DB (XDB) pre-auth out-of-bounds write in qmhParseAuth: unauthenticated shared server crash through the listener port | 9.8 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-127507-Oracle-XML-DB-Pre-Auth-Out-of-Bounds-Write/) |
 | [CVE-2026-130526](CVE-2026-130526/README.md) | Adobe ColdFusion XSLT stylesheet XXE: unauthenticated code execution through a Model-Glue 3 application | 10.0 | Critical | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-130526-ColdFusion-XSLT-Stylesheet-XXE/) |
