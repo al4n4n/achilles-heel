@@ -3,6 +3,23 @@
   "entries": [
     {
       "ids": [
+        "CVE-2026-142621"
+      ],
+      "title": "Grafana SQL expressions race condition: two unauthenticated server crashes through anonymous Viewer access; code execution not reached",
+      "added": "2026-12-24",
+      "cvss": 9.2,
+      "type": "network-service",
+      "authors": [
+        "al4n4n (Dadb0d)"
+      ],
+      "writeup": "https://blog.al4n4n.com/CVE-2026-142621-Grafana-SQL-Expressions-Race-Condition/",
+      "affected_product": "Grafana",
+      "rce_achieved": false,
+      "dir": "CVE-2026-142621",
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-142621/README.md"
+    },
+    {
+      "ids": [
         "CVE-2026-151084"
       ],
       "title": "ExifTool GetValue eval injection through GitLab image upload: code execution as git for a regular authenticated account",

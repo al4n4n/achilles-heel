@@ -7,10 +7,11 @@ Each directory covers one vulnerability, or a pair disclosed together: a local l
 ## Latest critical research
 
 <!-- research-table:start -->
-The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. All 32 entries, every severity: [INDEX.md](INDEX.md).
+The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. All 33 entries, every severity: [INDEX.md](INDEX.md).
 
 | ID | Vulnerability | CVSS | Included |
 |---|---|---|---|
+| [CVE-2026-142621](CVE-2026-142621/README.md) | Grafana SQL expressions race condition: two unauthenticated server crashes through anonymous Viewer access; code execution not reached | 9.2 | PoC · pcap · Suricata · Sigma · raw evidence |
 | [CVE-2026-151084](CVE-2026-151084/README.md) | ExifTool GetValue eval injection through GitLab image upload: code execution as git for a regular authenticated account | 9.8 | PoC · pcap · Suricata · YARA · raw evidence |
 | [CVE-2026-143945](CVE-2026-143945/README.md) | Node.js 26 V8 JSON parser use-after-free: unauthenticated code execution over HTTP through an endpoint that echoes parsed JSON | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
 | [CVE-2026-127507](CVE-2026-127507/README.md) | Oracle Database XML DB (XDB) pre-auth out-of-bounds write in qmhParseAuth: unauthenticated shared server crash through the listener port | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
@@ -20,12 +21,11 @@ The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. 
 | [CVE-2026-134815](CVE-2026-134815/README.md) | simple-git --exec argument injection in listRemote() leading to command execution | 9.2 | PoC · pcap · Suricata · Sigma · raw evidence |
 | [CVE-2026-136716](CVE-2026-136716/README.md) | Drupal core installer access bypass: anonymous login as user 1 on an unfinished install | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
 | [CVE-2026-125615](CVE-2026-125615/README.md) | Movable Type mt-wizard.cgi unauthenticated OS command execution | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
-| [CVE-2026-61500](CVE-2026-61500/README.md) | Rejetto HFS session forgery via predictable cookie signing key | 9.8 | PoC · pcap · Suricata · Sigma · raw evidence |
 
 CVSS is the score stated in each directory's README.
 
 <details>
-<summary>Browse all 30 CVE IDs</summary>
+<summary>Browse all 31 CVE IDs</summary>
 
 **2026**
 
@@ -57,6 +57,7 @@ CVSS is the score stated in each directory's README.
 [CVE-2026-134815](CVE-2026-134815/README.md) ·
 [CVE-2026-136716](CVE-2026-136716/README.md) ·
 [CVE-2026-140097](CVE-2026-140097/README.md) ·
+[CVE-2026-142621](CVE-2026-142621/README.md) ·
 [CVE-2026-143945](CVE-2026-143945/README.md) ·
 [CVE-2026-151084](CVE-2026-151084/README.md)
 
