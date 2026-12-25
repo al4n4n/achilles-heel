@@ -3,6 +3,23 @@
   "entries": [
     {
       "ids": [
+        "CVE-2026-139968"
+      ],
+      "title": "Movable Type Listing Framework Perl code injection: unauthenticated code execution through the Data API with the installer's default Data API settings",
+      "added": "2026-12-25",
+      "cvss": 9.8,
+      "type": "network-service",
+      "authors": [
+        "al4n4n (Dadb0d)"
+      ],
+      "writeup": "https://blog.al4n4n.com/CVE-2026-139968-Movable-Type-Data-API-Perl-Code-Injection/",
+      "affected_product": "Movable Type",
+      "rce_achieved": true,
+      "dir": "CVE-2026-139968",
+      "entry_url": "https://github.com/al4n4n/achilles-heel/blob/main/CVE-2026-139968/README.md"
+    },
+    {
+      "ids": [
         "CVE-2026-142621"
       ],
       "title": "Grafana SQL expressions race condition: two unauthenticated server crashes through anonymous Viewer access; code execution not reached",
