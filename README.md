@@ -7,7 +7,7 @@ Each directory covers one vulnerability, or a pair disclosed together: a local l
 ## Latest critical research
 
 <!-- research-table:start -->
-The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. All 34 entries, every severity: [INDEX.md](INDEX.md).
+The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. All 35 entries, every severity: [INDEX.md](INDEX.md).
 
 | ID | Vulnerability | CVSS | Included |
 |---|---|---|---|
@@ -25,7 +25,7 @@ The 10 most recently added critical entries (CVSS 9.0 or higher), newest first. 
 CVSS is the score stated in each directory's README.
 
 <details>
-<summary>Browse all 32 CVE IDs</summary>
+<summary>Browse all 33 CVE IDs</summary>
 
 **2026**
 
@@ -60,7 +60,8 @@ CVSS is the score stated in each directory's README.
 [CVE-2026-140097](CVE-2026-140097/README.md) ·
 [CVE-2026-142621](CVE-2026-142621/README.md) ·
 [CVE-2026-143945](CVE-2026-143945/README.md) ·
-[CVE-2026-151084](CVE-2026-151084/README.md)
+[CVE-2026-151084](CVE-2026-151084/README.md) ·
+[CVE-2026-160795](CVE-2026-160795/README.md)
 
 </details>
 
