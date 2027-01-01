@@ -1,8 +1,14 @@
 # Index
 
-All 34 research entries in this repository, most recently added first.
+All 35 research entries in this repository, most recently added first.
 
 CVSS is the score stated in each directory's README; severity follows the CVSS v3 rating scale; "—" means no score is stated.
+
+## 2027
+
+| ID | Vulnerability | CVSS | Severity | Included | Write-up |
+|---|---|---|---|---|---|
+| [CVE-2026-160795](CVE-2026-160795/README.md) | SOGo SOPE resource handler path traversal: unauthenticated file read, and mailbox access in mailcow with the leaked Dovecot master credential | 7.5 | High | PoC · pcap · Suricata · Sigma · raw evidence | [Article](https://blog.al4n4n.com/CVE-2026-160795-SOGo-SOPE-Backslash-Path-Traversal/) |
 
 ## 2026
 
